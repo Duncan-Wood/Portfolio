@@ -25,7 +25,7 @@ Software engineer with a background in writing and rhetoric — I turn ambiguous
 - Improved the Algolia indexing pipeline, asset sync logic and email infrastructure (Postmark).
 
 ### Contract Developer — Mighty Crow (Jan 2025 – Nov 2025)
-- Designed a rule-based housing-compliance engine using database triggers and functions to automate real-time certification state cascades across regulatory registries.
+- Designed a rule-based housing-compliance engine that automates real-time certification state cascades across regulatory registries, using Xano database triggers and functions on the backend, fired by actions in the WeWeb frontend.
 - Shipped a HIPAA-compliant document-conversion service on Google Cloud Run that replaced an expensive commercial tool, with a full automated test suite.
 
 ## Projects

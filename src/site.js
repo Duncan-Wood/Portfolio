@@ -58,7 +58,7 @@ export const experienceData = [
     start: "2025-01",
     end: "2025-11",
     bullets: [
-      "Designed a rule-based compliance engine using database triggers and functions to automate real-time housing-certification state cascades across regulatory registries.",
+      "Designed a rule-based compliance engine that automates real-time housing-certification state cascades across regulatory registries, using Xano database triggers and functions on the backend, fired by actions in the WeWeb frontend.",
       "Independently designed and shipped a HIPAA-compliant Python/Flask document-conversion service on Google Cloud Run — replacing an expensive commercial alternative — with a full unit, integration, and performance test suite.",
     ],
   },
