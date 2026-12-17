@@ -10,11 +10,12 @@ const About = () => {
           <p className="text-gray-600 leading-relaxed ">
             I'm a software engineer with a background in writing and rhetoric —
             a combination that helps me turn ambiguous, high-stakes problems into
-            reliable software and communicate the thinking behind it. Over the
-            past two years I've owned the stability of a 70+ customer platform,
-            built internal tools from an empty repo, and worked across Python,
-            TypeScript, Ruby on Rails, and Google Cloud. I'm especially drawn to
-            work that widens access and supports mental health.
+            reliable software and communicate the thinking behind it. I now build
+            web applications at ASRC Federal supporting NASA's SCaN program.
+            Before that, at EcoMap, I owned the stability of a 70+ customer
+            platform, built internal tools from an empty repo, and worked across
+            Python, TypeScript, Ruby on Rails, and Google Cloud. I'm especially
+            drawn to work that widens access and supports mental health.
           </p>
         </div>
       </div>

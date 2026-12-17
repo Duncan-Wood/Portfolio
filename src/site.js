@@ -6,7 +6,7 @@ export const PERSON = {
   location: "Washington, D.C. area",
   email: "duncanwoodpro@gmail.com",
   summary:
-    "Software engineer with a background in writing and rhetoric — I turn ambiguous, high-stakes problems into reliable software and communicate the thinking behind it. I'm especially drawn to work that widens access and supports mental health. Based in the Washington, D.C. area.",
+    "Software engineer with a background in writing and rhetoric — I turn ambiguous, high-stakes problems into reliable software and communicate the thinking behind it. I'm especially drawn to work that widens access and supports mental health.",
   profiles: [
     "https://www.linkedin.com/in/duncanwoodpro/",
     "https://github.com/Duncan-Wood",
@@ -53,7 +53,7 @@ export const experienceData = [
     ],
   },
   {
-    role: "Contract Developer",
+    role: "Contract Full-Stack Developer",
     company: "Mighty Crow",
     start: "2025-01",
     end: "2025-11",

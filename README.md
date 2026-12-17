@@ -1,6 +1,6 @@
 # Duncan Wood
 
-Software engineer with a background in writing and rhetoric — I turn ambiguous, high-stakes problems into reliable software and communicate the thinking behind it. I'm especially drawn to work that widens access and supports mental health. Based in the Washington, D.C. area.
+Software engineer with a background in writing and rhetoric — I turn ambiguous, high-stakes problems into reliable software and communicate the thinking behind it. I'm especially drawn to work that widens access and supports mental health.
 
 - **Email:** [duncanwoodpro@gmail.com](mailto:duncanwoodpro@gmail.com)
 - **Website:** [duncanwoodpro.netlify.app](https://duncanwoodpro.netlify.app/)
@@ -24,7 +24,7 @@ Software engineer with a background in writing and rhetoric — I turn ambiguous
 - Developed features and weekly deployments for a multi-tenant white-label platform built in Bubble, supported by Firebase, GCP and Algolia.
 - Improved the Algolia indexing pipeline, asset sync logic and email infrastructure (Postmark).
 
-### Contract Developer — Mighty Crow (Jan 2025 – Nov 2025)
+### Contract Full-Stack Developer — Mighty Crow (Jan 2025 – Nov 2025)
 - Designed a rule-based housing-compliance engine that automates real-time certification state cascades across regulatory registries, using Xano database triggers and functions on the backend, fired by actions in the WeWeb frontend.
 - Shipped a HIPAA-compliant document-conversion service on Google Cloud Run that replaced an expensive commercial tool, with a full automated test suite.
 
