@@ -35,7 +35,7 @@ const buildPerson = () => ({
     name: job.role,
     occupationLocation: { "@type": "Organization", name: job.company },
     startDate: job.start,
-    endDate: job.end,
+    ...(job.end ? { endDate: job.end } : {}),
     description: job.bullets.join(" "),
   })),
   alumniOf: PERSON.education.map((entry) => ({
@@ -118,7 +118,7 @@ ${entries}
 
 export function buildLlmsTxt() {
   const job = (entry) =>
-    [`### ${entry.role} — ${entry.company} (${entry.dates})`, ...entry.bullets.map((bullet) => `- ${bullet}`)].join("\n");
+    [`### ${entry.role} — ${entry.company} (${entry.start} – ${entry.end ?? "present"})`, ...entry.bullets.map((bullet) => `- ${bullet}`)].join("\n");
 
   const project = (entry) =>
     `- **${entry.name}** (${entry.tech}) — ${entry.description}${entry.github ? ` Source: ${entry.github}` : ""}${entry.live ? ` Live: ${entry.live}` : ""}`;

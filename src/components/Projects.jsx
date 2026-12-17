@@ -13,10 +13,8 @@ import thrivetracker from "../assets/Projects/thrivetracker.png";
 import thrivetracker_motion from "../assets/Projects/thrivetracker-motion.gif";
 import coping_corner from "../assets/Projects/coping-corner-screenshot.png";
 import coping_corner_motion from "../assets/Projects/coping-corner-motion.gif";
-import dog_city from "../assets/Projects/dog-city-screenshot.png";
-import dog_city_motion from "../assets/Projects/dog-city-motion.gif";
-import sunrise_weather from "../assets/Projects/sunrise-weather-screenshot.png";
-import sunrise_weather_motion from "../assets/Projects/sunrise-weather-motion.gif";
+import kickball from "../assets/Projects/kickball.png";
+import melee_power_rankings from "../assets/Projects/melee-pr.png";
 
 
 
@@ -24,8 +22,8 @@ export const projectArt = {
   "Hemingway Search Engine": { still: hemingway, motion: hemingway_motion },
   "Coping Corner": { still: coping_corner, motion: coping_corner_motion },
   ThriveTracker: { still: thrivetracker, motion: thrivetracker_motion },
-  "Dog City": { still: dog_city, motion: dog_city_motion },
-  "Sunrise Weather": { still: sunrise_weather, motion: sunrise_weather_motion },
+  "Kickball Field View": { still: kickball, motion: kickball },
+  "Melee Power Rankings": { still: melee_power_rankings, motion: melee_power_rankings },
 };
 
 const PERSONAL_PREVIEW_COUNT = 3;

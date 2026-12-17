@@ -25,12 +25,15 @@ test("the person carries the roles and schooling the resume claims", () => {
   expect(person.alumniOf.map((org) => org.name)).toContain("General Assembly");
 });
 
-test("no role is published as current, because none of them are", () => {
+test("only the current role is published without an end date", () => {
   const person = graphOf("Person");
 
-  expect(person.worksFor).toBeUndefined();
   for (const role of person.hasOccupation) {
     expect(role.startDate).toMatch(/^\d{4}-\d{2}$/);
+  }
+  const openRoles = person.hasOccupation.filter((role) => role.endDate === undefined);
+  expect(openRoles.map((role) => role.occupationLocation.name)).toEqual(["ASRC Federal"]);
+  for (const role of person.hasOccupation.filter((role) => role.endDate !== undefined)) {
     expect(role.endDate).toMatch(/^\d{4}-\d{2}$/);
   }
 });

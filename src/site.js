@@ -21,16 +21,35 @@ export const PAGES = [{ path: "/", changefreq: "monthly", priority: "1.0" }];
 
 export const experienceData = [
   {
+    role: "Web Developer",
+    company: "ASRC Federal",
+    start: "2026-10",
+    bullets: [
+      "Web developer on ASRC Federal's web team supporting NASA's Space Communications and Navigation (SCaN) program.",
+      "Build and maintain web applications across the front end, back end and database layers, using ColdFusion, JavaScript, HTML and SQL.",
+    ],
+  },
+  {
     role: "Software Engineer",
     company: "EcoMap Technologies",
-    start: "2023-11",
+    start: "2025-04",
     end: "2026-07",
     bullets: [
       "Became the sole engineer maintaining a 70+ customer white-labeled platform, owning the full cycle from triage to weekly deploys while keeping customer escalations low.",
       "Built and shipped several State Scorecard intelligence-report modules (including Population and Business Formation & Survival) on a Ruby on Rails platform, backed by BigQuery data models and automated monthly refreshes.",
       "Helped design and did much of the refining on a shared AI-summary system that turns report data into plain-language narratives with a structured LLM schema, reused across multiple report modules.",
-      "Root-caused and fixed a production SQL-injection vulnerability, and helped lead a zero-downtime credential rotation across four services.",
       "Built self-directed search-log analysis tooling that revealed how much traffic came from bots, then shipped an upstream fix to cut wasted requests and infrastructure spend.",
+    ],
+  },
+  {
+    role: "Jr. Full Stack Engineer",
+    company: "EcoMap Technologies",
+    start: "2023-10",
+    end: "2025-04",
+    bullets: [
+      "Built Update Detector from an empty repo as lead developer: an internal Next.js and Supabase tool the data team uses to accept or reject proposed changes to asset data before they go live.",
+      "Developed features and weekly deployments for a multi-tenant white-label platform built in Bubble, supported by Firebase, GCP and Algolia.",
+      "Improved the Algolia indexing pipeline, asset sync logic and email infrastructure (Postmark).",
     ],
   },
   {
@@ -68,6 +87,22 @@ export const professionalProjects = [
 
 export const personalProjects = [
   {
+    name: "Kickball Field View",
+    tech: "JavaScript | Cloudflare Workers | Google Sheets API | OAuth",
+    description:
+      "A free lineup page for kickball teams. The captain keeps the lineup in their own Google Sheet, and players open one link on their phone to see who plays where each inning, the kicking order and season totals. No accounts or installs needed.",
+    live: "https://duncan-wood.github.io/kickball/",
+    github: "https://github.com/Duncan-Wood/kickball",
+  },
+  {
+    name: "Melee Power Rankings",
+    tech: "React | Vite | Glicko-2",
+    description:
+      "Power rankings for Super Smash Bros. Melee series (CHUD HOUSE and SCSS East and West), built from every set on start.gg, with player pages, head-to-head records with win odds, upset highlights and a top-20 countdown reveal.",
+    live: "https://duncan-wood.github.io/melee-pr/",
+    github: "https://github.com/Duncan-Wood/melee-pr",
+  },
+  {
     name: "Hemingway Search Engine",
     tech: "React | Flask | Word2Vec | NumPy",
     description:
@@ -88,22 +123,6 @@ export const personalProjects = [
       "A full-stack application with time-tracking and progress-monitoring features to support individuals in their addiction-recovery journey.",
     github: "https://github.com/Duncan-Wood/ThriveTracker-Frontend",
   },
-  {
-    name: "Dog City",
-    tech: "React | Axios | ChartJS",
-    description:
-      "A React web app for dog lovers that lets users browse 172 dog breeds and view their characteristics and images.",
-    live: "https://dog-city.netlify.app/",
-    github: "https://github.com/Duncan-Wood/Dog-City",
-  },
-  {
-    name: "Sunrise Weather",
-    tech: "HTML | Axios | JavaScript",
-    description:
-      "A single-page website that displays current weather information from a weather API alongside a random quote to brighten your day.",
-    live: "https://sunrise-weather.surge.sh",
-    github: "https://github.com/Duncan-Wood/Sunrise-Weather",
-  },
 ];
 
 export const skillGroups = [
@@ -115,6 +134,8 @@ export const skillGroups = [
       { name: "Python", url: "https://www.python.org/" },
       { name: "Ruby", url: "https://www.ruby-lang.org/" },
       { name: "SQL" },
+      { name: "ColdFusion", url: "https://www.adobe.com/products/coldfusion-family.html" },
+      { name: "HTML & CSS", url: "https://developer.mozilla.org/en-US/docs/Web/HTML" },
     ],
   },
   {
@@ -123,6 +144,7 @@ export const skillGroups = [
       { name: "Ruby on Rails", url: "https://rubyonrails.org/" },
       { name: "React", url: "https://react.dev/" },
       { name: "Next.js", url: "https://nextjs.org/" },
+      { name: "jQuery", url: "https://jquery.com/" },
       { name: "Node.js", url: "https://nodejs.org/" },
       { name: "Flask", url: "https://flask.palletsprojects.com/" },
       { name: "FastAPI", url: "https://fastapi.tiangolo.com/" },
