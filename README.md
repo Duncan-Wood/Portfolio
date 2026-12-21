@@ -37,7 +37,7 @@ Software engineer with a background in writing and rhetoric — I turn ambiguous
 
 ### Personal
 - **Kickball Field View** — a free lineup page for kickball teams: the captain keeps the lineup in a Google Sheet, and players open one link to see positions by inning, the kicking order and season totals. _JavaScript · Cloudflare Workers · Google Sheets API · OAuth_ — [live](https://duncan-wood.github.io/kickball/) · [GitHub](https://github.com/Duncan-Wood/kickball)
-- **Melee Power Rankings** — power rankings for Super Smash Bros. Melee series (CHUD HOUSE and SCSS East and West), built from every set on start.gg. _React · Vite · Glicko-2_ — [live](https://duncan-wood.github.io/melee-pr/) · [GitHub](https://github.com/Duncan-Wood/melee-pr)
+- **Melee Power Rankings** — power rankings for Super Smash Bros. Melee series, built from every set on start.gg. _React · Vite · Glicko-2_ — [live](https://duncan-wood.github.io/melee-pr/) · [GitHub](https://github.com/Duncan-Wood/melee-pr)
 - **Hemingway Search Engine** — similarity search over a text corpus using a Word2Vec model and NumPy. _React · Flask · Word2Vec · NumPy_ — [GitHub](https://github.com/Duncan-Wood/Hemingway-Search-Engine)
 - **Coping Corner** — a full-stack app for people managing mental health, with auth, resource sharing, and community. _React · PostgreSQL_ — [GitHub](https://github.com/Duncan-Wood/Coping-Corner-Frontend)
 - **ThriveTracker** — time-tracking and progress monitoring to support addiction recovery. _React · Django · Tailwind_ — [GitHub](https://github.com/Duncan-Wood/ThriveTracker-Frontend)

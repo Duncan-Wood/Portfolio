@@ -98,7 +98,7 @@ export const personalProjects = [
     name: "Melee Power Rankings",
     tech: "React | Vite | Glicko-2",
     description:
-      "Power rankings for Super Smash Bros. Melee series (CHUD HOUSE and SCSS East and West), built from every set on start.gg, with player pages, head-to-head records with win odds, upset highlights and a top-20 countdown reveal.",
+      "Power rankings for Super Smash Bros. Melee series, built from every set on start.gg, with player pages, head-to-head records with win odds, upset highlights and a top-20 countdown reveal.",
     live: "https://duncan-wood.github.io/melee-pr/",
     github: "https://github.com/Duncan-Wood/melee-pr",
   },
