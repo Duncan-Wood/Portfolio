@@ -1,5 +1,4 @@
 import { useRef, useState } from "react";
-import emailjs from "emailjs-com";
 
 import { gameProgressPrefill } from "../game-progress";
 import Button from "./Button";
@@ -10,8 +9,7 @@ import github from "../assets/github.png";
 import resume from "../assets/resume.png";
 
 const Contact = () => {
-  // The inputs' `name` attributes must match the EmailJS template; a rename
-  // silently empties that field in the delivered email.
+  // Netlify drops any field that is not in the form it found in the deployed HTML.
   const form = useRef();
 
   const [status, setStatus] = useState(null);
@@ -20,22 +18,21 @@ const Contact = () => {
   const sendEmail = (e) => {
     e.preventDefault();
 
-    emailjs
-      .sendForm(
-        "service_cga7jcz",
-        "contact_form",
-        form.current,
-        "UHwNnvmJByK7HhFBu"
-      )
-      .then(
-        () => {
-          setStatus("success");
-          form.current.reset();
-        },
-        () => {
-          setStatus("error");
+    fetch("/", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams(new FormData(form.current)).toString(),
+    })
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error(`Netlify refused the form with ${response.status}`);
         }
-      );
+        setStatus("success");
+        form.current.reset();
+      })
+      .catch(() => {
+        setStatus("error");
+      });
   };
 
   return (
@@ -88,10 +85,13 @@ const Contact = () => {
       <div className="flex justify-center">
         <form
           id="contact__form"
+          name="contact"
+          data-netlify="true"
           ref={form}
           onSubmit={sendEmail}
           className="space-y-4"
         >
+          <input type="hidden" name="form-name" value="contact" />
           <div>
             <label
               className="block text-gray-700 font-bold mb-2 flex justify-center"
@@ -103,7 +103,7 @@ const Contact = () => {
               className="w-full border border-gray-400 p-2 rounded-lg"
               type="text"
               id="name"
-              name="from_name"
+              name="name"
               autoComplete="name"
             />
           </div>
@@ -118,7 +118,7 @@ const Contact = () => {
               className="w-full border border-gray-400 p-2 rounded-lg"
               type="email"
               id="email"
-              name="user_email"
+              name="email"
               autoComplete="email"
             />
           </div>
