@@ -15,9 +15,10 @@ Software engineer with a background in writing and rhetoric — I turn ambiguous
 
 ### Software Engineer — EcoMap Technologies (Apr 2025 – Jul 2026)
 - Became the sole engineer maintaining a 70+ customer white-labeled platform, owning the full cycle from triage to weekly deploys while keeping customer escalations low.
-- Built and shipped several State Scorecard intelligence-report modules (including Population and Business Formation & Survival) on a Ruby on Rails platform, backed by BigQuery models and automated monthly refreshes.
-- Helped design and refine a shared AI-summary system that turns report data into plain-language narratives with a structured LLM schema, reused across multiple report modules.
-- Built self-directed search-log analysis tooling that revealed how much traffic came from bots, then shipped an upstream fix to cut wasted requests and infrastructure spend.
+- Built the Business Formation & Survival State Scorecard report module end to end and co-built the Population module on a Ruby on Rails platform, backed by BigQuery models and automated monthly refreshes.
+- Generalized a colleague's single-report LLM summarization service into a shared system the whole report suite uses, then integrated three more report modules onto it.
+- Traced a sudden doubling of the search bill to bot traffic with log-analysis tooling I built, stopped those requests at the source, then followed up with CAPTCHA, rate limiting and index pruning that brought monthly costs back to baseline.
+- Built a dry-run-by-default export, verify, delete and confirm-empty pipeline for search records, and used it to decommission about 50 customer environments as customers moved off the legacy platform.
 
 ### Jr. Full Stack Engineer — EcoMap Technologies (Oct 2023 – Apr 2025)
 - Built Update Detector from an empty repo as lead developer: an internal Next.js and Supabase tool the data team uses to accept or reject proposed changes to asset data before they go live.
@@ -32,7 +33,7 @@ Software engineer with a background in writing and rhetoric — I turn ambiguous
 
 ### Professional
 - **Update Detector** — an internal tool EcoMap's data team uses to review proposed changes to asset data, accepting or rejecting each suggested update before it goes live. Built from an empty repo as lead developer. _Next.js · TypeScript · Supabase_
-- **AI Report Summaries** — a shared system that turns report data into plain-language narrative summaries with a structured LLM schema, reusable across report modules. A team effort I helped design and did much of the refining on. _Ruby on Rails · LLM_
+- **AI Report Summaries** — a shared system that turns report data into plain-language narrative summaries with a structured LLM schema. A colleague built it for one report; I generalized it so the whole report suite could use it and integrated three more report modules onto it. _Ruby on Rails · LLM_
 - **HIPAA Document-Conversion Service** — a HIPAA-compliant microservice that converts documents on demand, replacing an expensive commercial tool, with full unit, integration, and performance tests. _Python · Flask · Google Cloud Run_
 
 ### Personal

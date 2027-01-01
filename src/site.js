@@ -36,9 +36,10 @@ export const experienceData = [
     end: "2026-07",
     bullets: [
       "Became the sole engineer maintaining a 70+ customer white-labeled platform, owning the full cycle from triage to weekly deploys while keeping customer escalations low.",
-      "Built and shipped several State Scorecard intelligence-report modules (including Population and Business Formation & Survival) on a Ruby on Rails platform, backed by BigQuery data models and automated monthly refreshes.",
-      "Helped design and did much of the refining on a shared AI-summary system that turns report data into plain-language narratives with a structured LLM schema, reused across multiple report modules.",
-      "Built self-directed search-log analysis tooling that revealed how much traffic came from bots, then shipped an upstream fix to cut wasted requests and infrastructure spend.",
+      "Built the Business Formation & Survival State Scorecard report module end to end and co-built the Population module on a Ruby on Rails platform, backed by BigQuery models and automated monthly refreshes.",
+      "Generalized a colleague's single-report LLM summarization service into a shared system the whole report suite uses, then integrated three more report modules onto it.",
+      "Traced a sudden doubling of the search bill to bot traffic with log-analysis tooling I built, stopped those requests at the source, then followed up with CAPTCHA, rate limiting and index pruning that brought monthly costs back to baseline.",
+      "Built a dry-run-by-default export, verify, delete and confirm-empty pipeline for search records, and used it to decommission about 50 customer environments as customers moved off the legacy platform.",
     ],
   },
   {
@@ -75,7 +76,7 @@ export const professionalProjects = [
     name: "AI Report Summaries",
     tech: "Ruby on Rails | LLM | Structured Output",
     description:
-      "A shared system that turns report data into plain-language narrative summaries using a structured LLM schema, reusable across multiple report modules. A team effort I helped design and did much of the refining on.",
+      "A shared system that turns report data into plain-language narrative summaries using a structured LLM schema. A colleague built it for one report; I generalized it so the whole report suite could use it and integrated three more report modules onto it.",
   },
   {
     name: "HIPAA Document-Conversion Service",
