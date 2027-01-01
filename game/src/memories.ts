@@ -19,8 +19,8 @@ export const CHAPTERS: Chapter[] = [
         body:
           'Weekend contract work. Every file had to open as a PDF, and the data '
           + 'was medical.\n\n'
-          + 'I built one door for all of it. It reads the first few bytes to tell '
-          + 'what it is and gives back a PDF, with tests to prove it is safe.\n\n'
+          + 'I built one door for all of it. It works out what each file is and '
+          + 'gives back a PDF, with tests to prove it is safe.\n\n'
           + 'I told my boss you could build a whole business on it. It still runs for '
           + 'about two dollars a month.'
       },
